@@ -57,6 +57,8 @@ Tällä viikolla tutustutaan Challenge Factoryyn yleisesti yhdessä ja otetaan t
  - Unity3D
  - Git
  - Krita, Gimp, Photoshop?
+- Project Plan alottelu
+- GDD tutustuminen ja alottelu
 
 ## Projektinhallinta
 
