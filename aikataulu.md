@@ -2,7 +2,7 @@
 
 Täältä löytyy alustava aikataulu. Voinemme käyttää tätä myös peliprojektin vaiheiden aikataulutukseen ellemme keksi parempaa välinettä.
 
-##  Viikko x
+##  Viikko 20
 
 Tällä viikolla tutustutaan Challenge Factoryyn yleisesti yhdessä ja otetaan työpisteet haltuun. Tämän jälkeen kun päästään työskentelemään tiimeissä, pääsemme aloittamaan pelinkehityksen. Ensi viikon askeleet voisivat olla seuraavat:
 
@@ -18,3 +18,17 @@ Tällä viikolla tutustutaan Challenge Factoryyn yleisesti yhdessä ja otetaan t
  - Unity3D
  - Git
  - Krita, Gimp, Photoshop?
+
+##  Viikko 21
+
+##  Viikko 22
+
+##  Viikko 23
+
+##  Viikko 24
+
+##  Viikko 25
+
+##  Viikko 26
+
+##  Viikko 27
