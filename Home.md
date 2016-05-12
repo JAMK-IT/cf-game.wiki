@@ -1,5 +1,7 @@
 # Challenge Factory 2016 - Pelidevaus
 
+![](http://www.guidohenkel.com/images/UnityLogo.png)
+
 Tervetuloa CF16 pelidevaajien wikiin. Täältä löytyy kaikki oleellinen pelinkehityshaasteeseen liittyen, ja tätä voimme käyttää myös dokumentointiin.
 
 ## Peliprojektin ideointi
