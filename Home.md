@@ -1,10 +1,10 @@
 # Challenge Factory 2016 - Pelidevaus
 
-Tervetuloa CF16 pelidevaajien wikiin. Täältä löytyy kaikki oleellinen pelinkehityshaasteeseen liittyen, ja tätä tulemme käyttämään dokumentointiin.
+Tervetuloa CF16 pelidevaajien wikiin. Täältä löytyy kaikki oleellinen pelinkehityshaasteeseen liittyen, ja tätä voimme käyttää myös dokumentointiin.
 
 ## Peli
 
 - [Ideointi](ideointi)
-- [Teknologiat]()
+- [Teknologiat](teknologiat)
 - [Aikataulutus](aikataulu)
 - [Projektinhallinta]()
