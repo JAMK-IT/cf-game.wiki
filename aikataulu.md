@@ -10,6 +10,7 @@ Tällä viikolla tutustutaan Challenge Factoryyn yleisesti yhdessä ja otetaan t
  - Github
  - Slack
  - Trello
+ - Lean-malli
 - Peli-idean jatkokehitys ja suunnittelu
 - Työn jakaminen
 - Aikataulutus
