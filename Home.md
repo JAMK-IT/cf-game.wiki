@@ -6,5 +6,5 @@ Tervetuloa CF16 pelidevaajien wikiin. Täältä löytyy kaikki oleellinen pelink
 
 - [Ideointi]()
 - [Teknologiat]()
-- [Aikataulutus]()
+- [Aikataulutus](aikataulu)
 - [Projektinhallinta]()
