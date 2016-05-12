@@ -1,6 +1,6 @@
 # Teknologiat
 
-Tässä listattuna lähtökohtaiset teknologiat. Muutoksia voi tulla. Ehdotuksia otetaan vastaan!
+Tässä listattuna lähtökohtaiset teknologiat. Muutoksia voi tulla. Ehdotuksia otetaan vastaan! Tehdään johonkin joku fiksumpi dokumentti näistäkin sitten. GDD on hyvä dokkari.
 
 ## Unity3D
 
