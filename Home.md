@@ -7,4 +7,14 @@ Tervetuloa CF16 pelidevaajien wikiin. Täältä löytyy kaikki oleellinen pelink
 - [Ideointi](ideointi)
 - [Teknologiat](teknologiat)
 - [Aikataulutus](aikataulu)
-- [Projektinhallinta](projektinhallinta)
+
+## Projektinhallinta
+
+Käyttänemme paljon samoja palveluita mitä CF-porukka yleisestikkin
+
+- Trello
+- Slack
+- Github (Wiki/Issues)
+- Google Docs?
+
+Oleellisin dokumentti mitä kirjoitamme tulee olemaan Game Design Document eli GDD.
