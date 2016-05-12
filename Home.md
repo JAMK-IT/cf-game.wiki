@@ -6,6 +6,7 @@ Tervetuloa CF16 pelidevaajien wikiin. Täältä löytyy kaikki oleellinen pelink
 
 Niilon kanssa neuvoteltu lähtökohta pelille
 
+- Pelissä on hahmo ja tila missä hahmo voi tehdä toimintoja
 - Hahmo tekee tiettyjä prosesseja/tehtäväsarjoja
  - Esim. valmistaa lääkkeen, välineet ja annostelee lääkkeen
  - Ei saa tulla virheitä, esim. lattialle tippunutta tablettia ei nosteta tai lihakseen pistettävää lääkettä ei saa laittaa suoneen.
