@@ -8,9 +8,9 @@ Tervetuloa CF16 pelidevaajien wikiin. Täältä löytyy kaikki oleellinen pelink
 - [Teknologiat](teknologiat)
 - [Aikataulutus](aikataulu)
 
-## CFG2016 Aikataulu
+## Aikataulutus
 
-Täältä löytyy alustava aikataulu. Voinemme käyttää tätä myös peliprojektin vaiheiden aikataulutukseen ellemme keksi parempaa välinettä.
+Kirjoitetaan aikataulutus tarkemmin project planiin.
 
 ###  Viikko 20
 
