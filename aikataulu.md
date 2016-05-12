@@ -7,6 +7,11 @@
 - Työn jakaminen
 - Aikataulutus
 - Teknologioihin tutustuminen
- - Unity3D
- - Git
- - Krita, Gimp, Photoshop?
+ - Projektityökalut
+  - Github
+  - Slack
+  - Trello
+ - Tekniset työkalut
+  - Unity3D
+  - Git
+  - Krita, Gimp, Photoshop?
