@@ -1,12 +1,12 @@
 # Peliprojektin alustava suunnitelma
 
-Suunnittelimme toteuttavan pelin kolmiulotteisena yläviistosta kulmasta. Pelissä pystyy liikkua hahmolla eri tiloissa tekemässä eri prosesseja. Pelissä on tarkoitus liikkua myös potilashahmoja joiden kanssa voi keskustella.
+Suunnittelimme toteuttavan pelin kolmiulotteisena yläviistosta staattisesta kulmasta. Pelissä pystyy liikkumaan hahmolla eri tiloissa tekemässä eri prosesseja. Pelissä on tarkoitus liikkua myös potilashahmoja joiden kanssa voi keskustella.
 
-Potilashahmoilla on jokaisella oma henkilötunnus ja nimi (kahdella ihmisellä voi olla saman nimi)
+Potilashahmoilla on jokaisella oma henkilötunnus sekä etu- ja sukunimi (kahdella ihmisellä voi olla sama nimi).
 
-Tarkoitus on että peli sekoittaa tehtävät satunnaisesti per pelikerta joten jokainen pelikerta on erilainen ja näin säilyy jälleenpelaamisarvo sekä täten myös pedagoginen arvokin kasvaa.
+Tarkoitus on, että peli sekoittaa tehtävät satunnaisesti joka pelikerralla, joten jokainen pelikerta on erilainen. Näin jälleenpelaamisarvo säilyy, ja myös pedagoginen arvo kasvaa.
 
-Pelissä edetään tasoissa pelin vaikeutuessa joka tasolla tehtävien ollessa satunnaisia.
+Pelissä edetään tasoissa pelin vaikeutuessa joka tasolla tehtävien ollessa satunnaisia. Peli etenee sykleittäin, jotka ilmoitetaan pelin sisäisinä päivinä. Pelissä on koko ajan näkyvissä kello, jonka avulla pelaaja tietää, missä vaiheessa päivää on. 
 
 *kuva1*
 *kuva2*
