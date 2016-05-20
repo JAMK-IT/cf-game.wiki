@@ -8,6 +8,5 @@ Tarkoitus on, että peli sekoittaa tehtävät satunnaisesti joka pelikerralla, j
 
 Pelissä edetään tasoissa pelin vaikeutuessa joka tasolla tehtävien ollessa satunnaisia. Peli etenee sykleittäin, jotka ilmoitetaan pelin sisäisinä päivinä. Pelissä on koko ajan näkyvissä kello, jonka avulla pelaaja tietää, missä vaiheessa päivää on. 
 
-![](https://photos-1.dropbox.com/t/2/AABddf6p_EABeVkDFC12G-HhN2pcsNIxAxp5jZp8FIpd3w/12/277492755/jpeg/32x32/1/1463763600/0/2/IMG_20160517_105321.jpg/EP24lIkCGMgvIAcoBw/1FCh2QDXvTXwM1xQnO4WeHAauVrfaaSaoNNgJ3hTF7I?size_mode=3&size=2048x1536)
-*kuva2*
-*kuva3*
+Konsepti-kuvia löytyy täältä:
+https://www.dropbox.com/sh/v2rhtef86md8yrn/AADKqXJv3OaWNHB0GM9QFFAaa?dl=0
