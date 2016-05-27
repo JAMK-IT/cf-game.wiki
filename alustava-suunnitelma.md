@@ -12,3 +12,12 @@ Konsepti-kuvia löytyy täältä:
 https://www.dropbox.com/sh/v2rhtef86md8yrn/AADKqXJv3OaWNHB0GM9QFFAaa?dl=0
 
 Kuvat saa auki ilman Dropbox-tunnustakin.
+
+## Toivoisimme opiskelijoilta
+
+- Konsultaatiota
+- Testausta
+- Esimerkkejä prosesseista
+- Nimiehdotuksia!
+- Faktojen tarkistelua (jatkossa)
+- Mitä peliin haluttaisiin
