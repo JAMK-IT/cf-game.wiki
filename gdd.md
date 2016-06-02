@@ -4,17 +4,11 @@
 ## Theme / Setting / Genre
 ## Core Gameplay Mechanics Brief
 ## Targeted platforms
-## Monetization model (Brief/Document)
 ## Project Scope
-## Project Description (Brief):
-## Project Description (Detailed)
-## Core Gameplay Mechanics (Detailed)
-### Mech 1
-### jne
-## Story (Brief)
-## Story (Detailed)
-## Gameplay (Brief)
-## Gameplay (Detailed)
+## Project Description
+## Core Gameplay Mechanics
+## Story
+## Gameplay
 ## Assets Needed
 ### 2D
 ### 3D
