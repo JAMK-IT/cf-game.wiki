@@ -4,8 +4,7 @@
 ## Theme / Setting / Genre
 ## Core Gameplay Mechanics Brief
 ## Targeted platforms
-## Project Scope
-## Project Description
+## Project Description and Scope
 ## Core Gameplay Mechanics
 ## Story
 ## Gameplay
