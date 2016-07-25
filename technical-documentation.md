@@ -55,7 +55,7 @@ External mouse or touchpad mouse.
 Keyboard.   
 
 Tablet:   
-Android 4.0 Ice Cream Sandwich.
+Android 4.0 Ice Cream Sandwich or newer.
 
 ### 2.3	Software environment
 
