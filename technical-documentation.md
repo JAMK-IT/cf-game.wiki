@@ -48,13 +48,13 @@ Add site for download.
 
 ### 2.2	Hardware environment
 
-PC:
+PC:   
 Windows 7/8/10 32&64bit.  
 GPU with OpenGL 3.2 support.   
 External mouse or touchpad mouse.   
 Keyboard.   
 
-Tablet:
+Tablet:   
 Android 4.0 Ice Cream Sandwich.
 
 ### 2.3	Software environment
