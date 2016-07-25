@@ -49,10 +49,10 @@ Add site for download.
 ### 2.2	Hardware environment
 
 PC:
-Windows 7/8/10 32&64bit.
-GPU with OpenGL 3.2 support.
-External mouse or touchpad mouse.
-Keyboard.
+Windows 7/8/10 32&64bit.  
+GPU with OpenGL 3.2 support.   
+External mouse or touchpad mouse.   
+Keyboard.   
 
 Tablet:
 Android 4.0 Ice Cream Sandwich.
