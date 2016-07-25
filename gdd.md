@@ -26,6 +26,57 @@ The game is made up of the core game and minigames. The patients under the care 
 ## Assets Needed
 ### 2D
 ### 3D
+### Heads
+Heads have numbers of different variations.
+### Arms
+Player's and patient's styles differ from each other.
+### Torsos
+Player's and patient's styles differ from each other.
+### Leg parts
+Feet, lower legs and upper legs are separated. Player's and patient's styles differ from each other.
+### Cross
+The patients under the care of the player are marked by a red cross above their heads.
+### Pointer
+### Structure
+* Wall
+* Window
+* Door
+* Sliding door
+### Furniture
+* Chair
+* Bed
+* Bulletin board
+* Counter
+* Cafeteria counter
+* Cafeteria showcase 1
+* Cafeteria showcase 2
+* Countertop sink
+* Garden table
+* IV drip stand
+* Low Table
+* Medicine cabinet
+* Medicine Tray
+* Trash can
+* Stretcher
+* Sink
+* Table
+* Toilet
+* Towel dispenser
+* Wall cabinet
+* Wardrobe
+### Plants
+* Tree 1
+Leafy tree, outdoors
+* Tree 2
+Leafy tree, out doors
+* Tree 3
+Coniferous tree, outdoors
+* Plant 1
+Leafy houseplant, indoors
+* Plant 2
+Cactus houseplant, indoors
+* Bush
+Outdoors
 ### Sound
 ### Code
 ### Animation
