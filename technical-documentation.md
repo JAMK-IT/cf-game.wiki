@@ -170,7 +170,7 @@ Contains one single item's data and handles functionality related to clicking th
 
 ### 4.1.10 ItemDatabase
 
-Contains all the items in the game and loading them from external JSON-file. Also contains the Item-class.
+Contains all the items in the game and loads them from external JSON-file. Also contains the Item-class.
 
 ### 4.1.11 PlayerControl
 
