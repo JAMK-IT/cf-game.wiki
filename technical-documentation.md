@@ -125,12 +125,184 @@ Player.json is a save file for local profiles. At the current version of the gam
 
 The game engine Unity does all exception handling. If an exception is thrown it will not be shown to the player. The game engine skips the components tasks and moves on. This may cause bugs during further testing.
  
-## 4 Module/class/process descriptions
-
-### 4.1 Overview
+## 4 Component descriptions
 
 Descriptions under this are for script components made for the game. Other components used in game are made with Unity and this document is not going in-depth to make the reader understand Unity.     
-The comments and the code itself document these components better. This document will give only short description what the component is designed to do.
+The comments and the code itself document these components better. This document will give only short description what the component is designed to do. Some minor components were left out.
+
+## 4.1 General components
+
+### 4.1.1 CameraMovement
+
+Handles all camera related functionality, like switching between different cameras and locking the camera to certain object.
+
+### 4.1.2 ClockTime + ChangeSprite
+
+Handles all game time related functionality, like switching time of day and checking that medicine has been administered at correct time.
+
+### 4.1.3 CombineMeshes
+
+Combines children's meshes to one mesh for performance boost.
+
+### 4.1.4 Computer + ComputerButtons
+
+Handles the ingame computer behavior.
+
+### 4.1.5 CustomizeCharacter
+
+Handles character customization related functionality.
+
+### 4.1.6 DoorOpen + SlidingDoors
+
+Handles opening and closing the doors.
+
+### 4.1.7 GameController + DayChangeCanvas
+
+Handles the general game flow, like changing day.
+
+### 4.1.8 Inventory
+
+Handles player inventory related functionality.
+
+### 4.1.9 ItemData
+
+Handles one single item's data.
+
+### 4.1.10 ItemDatabase
+
+Contains all the items in the game and loading them from external JSON-file.
+
+### 4.1.11 PlayerControl
+
+Handles player controlling related functionality.
+
+### 4.1.12 SavedData
+
+Handles saving and loading profile from external JSON-file.
+
+### 4.1.13 SavedVariables
+
+Contains variables that we don't want to lose when reloading the scene.
+
+### 4.1.14 ScoringSystem
+
+Handles player's score related functionality.
+
+### 4.1.15 SkipTimeCanvas
+
+Handles time skipping related functionality.
+
+## 4.2 NPC components
+
+### 4.2.1 Dialog
+
+Component used by NPCs to recognize close objects.
+
+### 4.2.2 ObjectManager
+
+Handles NPCs booking for objects.
+
+### 4.2.3 NPC
+
+The NPC-component is huge, and it should've been separated into many smaller components. The component handles the AI of the patient NPCs. It is built with state machine design.
+
+### 4.2.4 NPCManager
+
+Handles all the patient NPCs and spawning them.
+
+### 4.2.5 NurseAI
+
+Handles the AI of the nurse NPCs.
+
+### 4.2.6 ObjectInteraction
+
+Handles NPCs interacting with objects.
+
+## 4.3 Minigame components
+
+### 4.3.1 BigMedCont
+
+Handles the slingshot minigame's big medicine container which spawns pills.
+
+### 4.3.2 KasiDesi
+
+Handles hand disinfectant related functionality.
+
+### 4.3.3 MedCabinet + MedCabInventory + MedContainer
+
+Handles loading all medicines from database, creating medicine containers from them and displaying them in the medicine cabinet.
+
+### 4.3.4 MedCup
+
+Handles functionality of the 4 medicine cups in the slingshot minigame.
+
+### 4.3.5 Minigame1
+
+Handles general minigame related functionality, such as starting/quitting the minigame.
+
+### 4.3.6 MinigameManager
+
+Handles the general game flow of the slingshot minigame.
+
+### 4.3.7 Pill
+
+Handles functionality of the pills that are shot in the slingshot minigame.
+
+### 4.3.8 ScaleCamera
+
+Handles scaling the minigame camera to different aspect ratios.
+
+### 4.3.9 SlingShot
+
+Handles the slingshot related functionality.
+
+### 4.3.10 SplitPill
+
+Handles splitting pills midair.
+
+## 4.4 UI components
+
+### 4.4.1 FallingItem
+
+Handles animations for the falling items in the main menu.
+
+### 4.4.2 FloatTextCanvas + FloatTextNPC
+
+Handles displaying the floating text ingame.
+
+### 4.4.3 MouseOverIgnore
+
+Component used to ignore mouse over test in PlayerControl.
+
+### 4.4.4 PointerAnimation
+
+Animates the pointer via sin wave.
+
+### 4.4.5 Pulse
+
+Animates pulsing effect.
+
+### 4.4.6 TextBoxManager
+
+Displays patient's information and medicine card.
+
+### 4.4.7 Tooltip
+
+Displays panel to display item's information on mouse hover.
+
+### 4.4.8 UIManager
+
+Handles general UI related functionality like displaying the game over screen as well as pausing the game for some reason...
+
+## 4.5 Tutorial components 
+
+### 4.5.1 Mascot
+
+Handles animating the mascot according to it's state.
+
+### 4.5.2 Tutorial
+
+Handles the whole flow of the tutorial, created with state machine.
 
 ## 5 Outside components and technical solutions
 
