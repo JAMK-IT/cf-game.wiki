@@ -288,7 +288,7 @@ Displays patient's information and medicine card.
 
 ### 4.4.7 Tooltip
 
-Displays panel to display item's information on mouse hover.
+Shows panel to display item's information on mouse hover.
 
 ### 4.4.8 UIManager
 
