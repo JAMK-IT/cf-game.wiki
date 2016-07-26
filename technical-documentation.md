@@ -108,14 +108,14 @@ Items.json file includes all the medicine information which is used in the game.
         "canSplit": 1
     },    
 
-"ID" is used to identify and fetch the drugs information. 
-"Title" is the drug's effective agent.
-"Desc" is a short description of the drug.
-"Usage" is the name of a problem which this medicine can be used on. 
-"DefaultDos" is default dosage used in the game.
-"Dosages" are different dosages which can appear in the game.
-"DosagesPerDay" is an indication if there is a default for how many times in a day this medicine should be administrated. If this is 0, the game will randomize the number from one to four.
-"CanSplit" indicates if the drug is splittable.
+"ID" is used to identify and fetch the drugs information.    
+"Title" is the drug's effective agent.   
+"Desc" is a short description of the drug.   
+"Usage" is the name of a problem which this medicine can be used on.    
+"DefaultDos" is default dosage used in the game.   
+"Dosages" are different dosages which can appear in the game.   
+"DosagesPerDay" is an indication if there is a default for how many times in a day this medicine should be administrated.    If this is 0, the game will randomize the number from one to four.   
+"CanSplit" indicates if the drug is splittable.   
 
 #### 3.2.2 Save file
 
