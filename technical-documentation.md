@@ -78,7 +78,7 @@ Unity3D scripting uses C# or UnityScript (modified JavaScript).
 ### 3.1 Software architecture, modules, processes and design
 
 The game engine Unity3D has closed source code.
-Games with Unity are built with prefabs and instances of those prefabs. The prefabs are built from components like scripts, meshes, materials. The component scripts use JavaScript or C#. In this project we used C#.
+Games with Unity are built with prefabs and instances of those prefabs. The prefabs are built from components like scripts, meshes, materials. The component scripts use JavaScript or C#. In this project, C# was used.
 Some data like medicine and profile information are loaded from JSON files.   
 Since Unity's entity system is based on components, the script components do not use rich object-orientation. Scripts components in Unity aim to take care of one task. However they can be used on a larger scale, but it is not recommended.
 For example, in this project, an artificial intelligence was created for the patients in the game. This AI is not split into more than three components.    
