@@ -153,4 +153,5 @@ Game progression with unlockable rooms.
 - Doctor walking around changing patients medicine (maybe finding new problems)
 - More customization options:
     - Clothes
+- Wheel chair patients
 
