@@ -78,8 +78,9 @@ The game engine Unity3D has closed source code.
 Games with Unity are built with prefabs and instances of those prefabs. The prefabs are built from components like scripts, meshes, materials. The component scripts use JavaScript or C#. In this project we used C#.
 Some data like medicine and profile information are loaded from JSON files.   
 Since Unity's entity system is based on components, the script components do not use rich object-orientation. Scripts components in Unity aim to take care of one task. However they can be used on a larger scale, but it is not recommended.
-For example, in this project, we created an artificial intelligence for the patients in the game. This AI is not split into more than three components.   
-Components are part of instances of prefabs, game objects which can be placed into the game world. Component scripts take use of game objects "tags" or names to find each other to communicate.    
+For example, in this project, we created an artificial intelligence for the patients in the game. This AI is not split into more than three components.    
+
+Components are part of instances of prefabs, game objects which can be placed into the game world. Component scripts take use of game objects "tags" or names to find each other to communicate. However since Unity is closed source program, the search algorithm for this is unknown.  
 
 ### 3.2 Database architecture
 
