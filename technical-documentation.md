@@ -59,10 +59,10 @@ Android 4.0 Ice Cream Sandwich or newer.
 
 ### 2.3	Software environment
 
-Turbo Nurse is made with a game engine called [Unity3D](https://unity3d.com/). 
-Unity games require:
-Operating system: Windows 7 SP1+, 8, 10.
-Software: DirectX9 (shader model 2.0).
+Turbo Nurse is made with a game engine called [Unity3D](https://unity3d.com/).    
+Unity games require:    
+Operating system: Windows 7 SP1+, 8, 10.   
+Software: DirectX9 (shader model 2.0).   
 
 
 ### 2.4	Preconditions
