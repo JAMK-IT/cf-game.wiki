@@ -64,6 +64,7 @@ The patients under the care of the player are marked by a red cross above their 
 * Towel dispenser
 * Wall cabinet
 * Wardrobe
+
 ### Plants
 * Tree 1
 Leafy tree, outdoors
@@ -77,6 +78,7 @@ Leafy houseplant, indoors
 Cactus houseplant, indoors
 * Bush
 Outdoors
+
 ### Sound
 ### Code
 ### Animation
