@@ -68,17 +68,17 @@ The patients under the care of the player are marked by a red cross above their 
 
 ### Plants
 * Tree 1
-Leafy tree, outdoors
+	Leafy tree, outdoors
 * Tree 2
-* * Leafy tree, out doors
+	Leafy tree, out doors
 * Tree 3
-* * Coniferous tree, outdoors
+	Coniferous tree, outdoors
 * Plant 1
-* * Leafy houseplant, indoors
+	Leafy houseplant, indoors
 * Plant 2
-* * Cactus houseplant, indoors
+	Cactus houseplant, indoors
 * Bush
-* * Outdoors
+	Outdoors
 
 ### Sound
 ### Code
