@@ -70,7 +70,7 @@ Software: DirectX9 (shader model 2.0).
 
 ### 2.4    Preconditions
 
-The client didn't specify strict conditions, except the fact that game has to educate the player. 
+No strict conditions were specified, except the fact that game has to educate the player. 
 Unity3D scripting uses C# or UnityScript (modified JavaScript).
 
 ## 3 Architecture description
