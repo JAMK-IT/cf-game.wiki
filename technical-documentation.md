@@ -145,6 +145,8 @@ Game progression with unlockable rooms.
     - CPR
     - Liquid medicine administration
 - Networking for high scores.
+- NPC nurses to nurse patients who are not players responsibility
+- Doctor walking around changing patients medicine (maybe finding new problems)
 - More customization options:
     - Clothes
 
