@@ -26,7 +26,7 @@
 
 ## 1. Introduction
 ### 1.1	Purpose and coverage
-This documentation is designed to be public documentation about the project and the product made during Spring 2016. 
+This documentation is designed to be public documentation about the project and the product made during Summer 2016. 
 
 Technical documentation is for those who might want to know something about the process and the product itself. It will also tell everything about the primary technologies used during the Turbo Nurse game production.
 
@@ -43,7 +43,7 @@ Game engine [Unity3D](https://unity3d.com/unity).
 
 ### 2.1	Application domain
 
-Turbo Nurse is a standalone game made for Need 4 Speed project at JAMK, Jyväskylä's university of applied sciences. 
+Turbo Nurse is a standalone education game made for Need 4 Speed project at JAMK, Jyväskylä's university of applied sciences. 
 Add site for download. 
 
 ### 2.2	Hardware environment
@@ -76,17 +76,38 @@ Unity3D scripting uses C# or UnityScript (modified JavaScript).
 
 The game engine Unity3D has closed source code.
 Games with Unity are built with prefabs and instances of those prefabs. The prefabs are built from components like scripts, meshes, materials. The component scripts use JavaScript or C#. In this project we used C#.
-Some data like medicine and profile information are loaded from JSON files. 
-Since Unity's entity system is based on components, the script components do not use rich object-orientation. Scripts are components that aim to handle only one task. 
-
-
-The game engine itself is written using JavaScript, with some assets loaded from JSON. The engine is written in a mix of procedural, functional and object-oriented programming style. The prototypical inheritance of JavaScript is exploited to produce class-based structures. 
-
-The software is split into backend PHP module and javascript game. PHP module handles databases and javascript module includes the game engine and game logic. 
-
-If future developments occur, the JavaScript implementation of the game engine might be subject to large scale refactoring. 
+Some data like medicine and profile information are loaded from JSON files.   
+Since Unity's entity system is based on components, the script components do not use rich object-orientation. Scripts components in Unity aim to take care of one task. However they can be used on a larger scale, but it is not recommended.
+For example, in this project, we created an artificial intelligence for the patients in the game. This AI is not split into more than three components.   
+Components are part of instances of prefabs, game objects which can be placed into the game world. Component scripts take use of game objects "tags" or names to find each other to communicate.    
 
 #### 3.2.2 Drug database
+
+The drug information in the game is listed in a JSON file. This JSON file is placed in StreamingAssets folder inside the game folder and is called Items.json. The file's structure is following:    
+    
+	{
+		"id": 0, 
+		"title": "Ibuprofen",
+		"desc": "Painkiller",
+		"usage": "Fever",
+		"defaultDos": 400,
+		"dosages": {
+			"small": 200,
+			"medium": 400,
+			"high": 800
+		},
+                "dosagesPerDay": 0,
+		"canSplit": 1
+	},    
+
+"ID" is used to identify and fetch the drugs information. 
+"Title" is the drug's effective agent.
+"Desc" is a short description of the drug.
+"Usage" is the name of a problem which this medicine can be used on. 
+"DefaultDos" is default dosage used in the game.
+"Dosages" are different dosages which can appear in the game.
+"DosagesPerDay" is an indication if there is a default for how many times in a day this medicine should be administrated. If this is 0, the game will randomize the number from one to four.
+"CanSplit" indicates if the drug is splittable.
 
 The drug database is hosted on a VPS provided by Digital Ocean
 and uses MySQL. It contains medicine data that is queried from 
