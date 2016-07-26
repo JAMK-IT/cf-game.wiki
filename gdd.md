@@ -25,6 +25,84 @@ The game isn't story-driven in its current state, as its function is to teach in
 The game is made up of the core game and minigames. The patients under the care of the player are marked by a red cross above their heads. The day cycle is split between morning, day, evening and night, during which patients will be needing their medicine. By clicking a patient, the player can check their status, name and ID. A patient's status will go up when given the correct drug at a correct time, and down if either the drug or administering time is incorrect. Additionally, a patient's status will decay over time, so the player can't leave them unattended for elongated periods of time. If a patient's status falls to zero, they will be taken to the ER, and as such, are not the player's responsibility any longer. If a patient's status reaches 100%, they've become completely healthy and as such, will leave the hospital, and are not the player's responsibility any longer. The player can check the patient card of any patient using the computer located in the office. The player must then place the correct dosages of each drug into the color-coded cups with the Angry Pills-minigame, and finally administer the drugs to the patients at correct times of the day. 
 ## Assets Needed
 ### 2D
+Main menu
+* Start button
+* Exit button
+* Options button
+* Customize button
+* Logo
+* Heart-shaped cursor
+* Tutorial prompt X button
+* Tutorial prompt V button
+* Character creation gender buttons
+* Save button
+* Cancel button
+* Stethoscope background graphic
+* Bandaid background graphic
+* Syringe background graphic
+
+HUD
+* Patient status window
+* Drug card
+* Time of day -icons (morning, day, evening, night)
+* Exit button
+* Settings button
+* Performance bar
+* Inventory
+* Inventory icons of drug cups (4)
+
+Pause Screen
+* "PAUSED" text
+* Back to menu button 
+* Resume button
+* Exit button
+
+Game Over Screen
+* Game Over text + splatter & bandaid
+* Replay button
+* Back to menu button
+
+Tutorial
+* Heartsy the Heart (Spritesheet of 25 variations and a scaleable speech bubble)
+* Tutorial complete text
+
+Minigame
+* Drug cabinet shelf
+* Hand disinfectant
+* Hand disinfectant particle 
+* Surface of a table
+* Background
+* Drug cups (4)
+* Empty cup button
+* Exit button
+
+Drugs
+* Ibuprofen - Box, pill and half a pill
+* Warfarin - Bottle, pill and half a pill
+* Simvastatin Box and pill
+* Trimethroprim - Box, pill and half a pill
+* Amoxillin - Box and pill
+* Phenoxymethylpenicillin - Box and pill
+* Simvastatin - Box and pill
+* Cetirizin - Box, pill and half a pill
+* Metformin - Box and pill
+* Ezomeprasol - Box and pill
+* Thyroxine - Box, pill and half a pill
+* Lisinopril - Box and pill
+* Furosemide - Box, pill and half a pill
+* Prednisone - Box, pill and half a pill
+
+Computer 
+* 2D-render of the ingame model of the computer
+* Desktop view
+* Skeduler window
+* Patient database window
+* Patient database patient card
+* Up button
+* Down button
+
+Icon
+
 ### 3D
 ### Heads
 Heads have numbers of different variations.
