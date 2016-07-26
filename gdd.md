@@ -104,24 +104,24 @@ Computer
 Icon
 
 ### 3D
-### Heads
+#### Heads
 Heads have numbers of different variations.
-### Arms
+#### Arms
 Player's and patient's styles differ from each other.
-### Torsos
+#### Torsos
 Player's and patient's styles differ from each other.
-### Leg parts
+#### Leg parts
 Feet, lower legs and upper legs are separated. Player's and patient's styles differ from each other.
-### Cross
+#### Cross
 The patients under the care of the player are marked by a red cross above their heads.
-### Pointer
-### Structure
+#### Pointer
+#### Structure
 * Wall
 * Window
 * Door
 * Sliding door
 
-### Furniture
+#### Furniture
 * Chair
 * Bed
 * Bulletin board
@@ -144,19 +144,35 @@ The patients under the care of the player are marked by a red cross above their 
 * Wall cabinet
 * Wardrobe
 
-### Plants
+#### Plants
 * Tree 1
-	Leafy tree, outdoors
 * Tree 2
-	Leafy tree, out doors
 * Tree 3
-	Coniferous tree, outdoors
 * Plant 1
-	Leafy houseplant, indoors
 * Plant 2
-	Cactus houseplant, indoors
 * Bush
-	Outdoors
+
+#### Miscellaneous
+* Ambulance
+* Cash register
+* Clutter 1
+* Clutter 2
+* Clutter 3
+* Coffee cup
+* Coffee maker
+* Computer
+* Cookie tray
+* Dishes 1
+* Dishes 2
+* Disinfectant
+* Drinking glasses
+* Folder
+* Medicine tray
+* Pen holder
+* Piece of cake
+* Tray
+* Trays
+
 
 ### Sound
 ### Code
