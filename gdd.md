@@ -177,11 +177,12 @@ Indicates the area that is clicked by the player
 
 
 ### Sound
-* Boo - Starts playing after completed day if performance was lower than 30% 
-* Clap - Starts playing after completed day if performance was better than 90% 
-* Die - Starts playing if a patient's status falls to zero 
-* Ding - Starts playing when player flings a medicine successfully into a cup 
-* Gameover - Kukko - Starts playing at 7:00 every morning 
+* Boo - Plays after completed day if performance was lower than 30% 
+* Clap - Plays after completed day if performance was better than 90% 
+* Die - Plays if a patient's status falls to zero 
+* Ding - Plays when player flings a medicine successfully into a cup 
+* Game over - Plays if players performance falls to zero
+* Kukko - Plays at 7:00 every morning 
 * Main music - Plays at backround at all times
 * Pop1 - Plays when a pill hits the back wall in Angry Pills minigame
 * Pop2 - Plays when a pill hits the table in Angry Pills minigame
