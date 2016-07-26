@@ -115,6 +115,8 @@ Feet, lower legs and upper legs are separated. Player's and patient's styles dif
 #### Cross
 The patients under the care of the player are marked by a red cross above their heads.
 #### Pointer
+Indicates the area that is clicked by the player
+
 #### Structure
 * Wall
 * Window
@@ -133,7 +135,7 @@ The patients under the care of the player are marked by a red cross above their 
 * Garden table
 * IV drip stand
 * Low Table
-* Medicine cabinet
+* Medicine cabinet - doors are separated objects
 * Medicine Tray
 * Trash can
 * Stretcher
@@ -142,7 +144,7 @@ The patients under the care of the player are marked by a red cross above their 
 * Toilet
 * Towel dispenser
 * Wall cabinet
-* Wardrobe
+* Wardrobe - doors are separated objects
 
 #### Plants
 * Tree 1
