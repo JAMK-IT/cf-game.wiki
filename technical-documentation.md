@@ -146,15 +146,15 @@ Combines children's meshes to one mesh for performance boost.
 
 ### 4.1.4 Computer + ComputerButtons
 
-Handles the ingame computer behavior.
+Handles the ingame computer behavior, like displaying patient database and daily schedule.
 
 ### 4.1.5 CustomizeCharacter
 
-Handles character customization related functionality.
+Handles character customization related functionality, like changing gender or head model.
 
 ### 4.1.6 DoorOpen + SlidingDoors
 
-Handles opening and closing the doors.
+Handles opening/closing the doors and animating them when someone is nearby.
 
 ### 4.1.7 GameController + DayChangeCanvas
 
@@ -162,19 +162,19 @@ Handles the general game flow, like changing day.
 
 ### 4.1.8 Inventory
 
-Handles player inventory related functionality.
+Handles player's inventory related functionality, like adding and removing items.
 
 ### 4.1.9 ItemData
 
-Handles one single item's data.
+Contains one single item's data and handles functionality related to clicking the item.
 
 ### 4.1.10 ItemDatabase
 
-Contains all the items in the game and loading them from external JSON-file.
+Contains all the items in the game and loading them from external JSON-file. Also contains the Item-class.
 
 ### 4.1.11 PlayerControl
 
-Handles player controlling related functionality.
+Handles player controlling related functionality, like walking and targeting.
 
 ### 4.1.12 SavedData
 
@@ -192,6 +192,14 @@ Handles player's score related functionality.
 
 Handles time skipping related functionality.
 
+### 4.1.16 HeadChange + Heads
+
+Handles loading and changing the head models.
+
+### 4.1.17 IiroAnimBehavior + HoitsuAnimation
+
+Handles animations.
+
 ## 4.2 NPC components
 
 ### 4.2.1 Dialog
@@ -200,7 +208,7 @@ Component used by NPCs to recognize close objects.
 
 ### 4.2.2 ObjectManager
 
-Handles NPCs booking for objects.
+Handles NPCs booking for objects, such as beds and chairs.
 
 ### 4.2.3 NPC
 
@@ -234,7 +242,7 @@ Handles loading all medicines from database, creating medicine containers from t
 
 ### 4.3.4 MedCup
 
-Handles functionality of the 4 medicine cups in the slingshot minigame.
+Handles functionality of the medicine cups in the slingshot minigame, like adding and removing pills.
 
 ### 4.3.5 Minigame1
 
@@ -242,11 +250,11 @@ Handles general minigame related functionality, such as starting/quitting the mi
 
 ### 4.3.6 MinigameManager
 
-Handles the general game flow of the slingshot minigame.
+Handles general game flow of the slingshot minigame, like putting new pills to the slingshot when they spawn.
 
 ### 4.3.7 Pill
 
-Handles functionality of the pills that are shot in the slingshot minigame.
+Handles functionality of the pills that are shot with the slingshot, like splitting them by mouse click.
 
 ### 4.3.8 ScaleCamera
 
@@ -254,11 +262,11 @@ Handles scaling the minigame camera to different aspect ratios.
 
 ### 4.3.9 SlingShot
 
-Handles the slingshot related functionality.
+Handles slingshot related functionality, like pulling, shooting and drawing trajectory line.
 
 ### 4.3.10 SplitPill
 
-Handles splitting pills midair.
+Handles splitting pills midair and starting/stopping slow motion via trigger.
 
 ## 4.4 UI components
 
@@ -302,7 +310,7 @@ Handles animating the mascot according to it's state.
 
 ### 4.5.2 Tutorial
 
-Handles the whole flow of the tutorial, created with state machine.
+Handles the complete flow of the tutorial, created with state machine.
 
 ## 5 Outside components and technical solutions
 
