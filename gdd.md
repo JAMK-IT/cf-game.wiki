@@ -42,6 +42,7 @@ The patients under the care of the player are marked by a red cross above their 
 * Window
 * Door
 * Sliding door
+
 ### Furniture
 * Chair
 * Bed
@@ -69,15 +70,15 @@ The patients under the care of the player are marked by a red cross above their 
 * Tree 1
 Leafy tree, outdoors
 * Tree 2
-Leafy tree, out doors
+* * Leafy tree, out doors
 * Tree 3
-Coniferous tree, outdoors
+* * Coniferous tree, outdoors
 * Plant 1
-Leafy houseplant, indoors
+* * Leafy houseplant, indoors
 * Plant 2
-Cactus houseplant, indoors
+* * Cactus houseplant, indoors
 * Bush
-Outdoors
+* * Outdoors
 
 ### Sound
 ### Code
