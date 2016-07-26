@@ -4,7 +4,6 @@
     - 1.1 Purpose and coverage
     - 1.2 Product and environment
     - 1.3 References
-    - 1.4 Overview 
 - **2 System overview**
     - 2.1 Application domain
     - 2.2 Hardware environment
@@ -13,37 +12,36 @@
 - **3 Architecture description**
     - 3.1 Software architecture, modules, and processes
     - 3.2 Database architecture
-        - 3.2.1 Application database
-        - 3.2.2 Drug database
+        - 3.2.1 Drug database
+        - 3.2.2 Save file
     - 3.3 Bug and exception procedures
 - **4 Module, class and process descriptions**
 - **5 Outside components and technical solutions**
 - **6 Abandoned solutions**
 - **7 Follow-up development**
-- **8 Anything else worth of notice**
 
 ***
 
 ## 1. Introduction
-### 1.1	Purpose and coverage
+### 1.1    Purpose and coverage
 This documentation is designed to be public documentation about the project and the product made during Summer 2016. 
 
 Technical documentation is for those who might want to know something about the process and the product itself. It will also tell everything about the primary technologies used during the Turbo Nurse game production.
 
-### 1.2	Product and environment
+### 1.2    Product and environment
 The product name was decided to be Turbo Nurse. This product is designed to work as an education game for nursing students and graduates. The product will help these students in their endeavors to learn the basics and the advanced things of healthcare.
 
 The game is designed to work on as a standalone game on Windows and android tablets.
 
 More about the game design in game design document [here.](https://github.com/JAMK-IT/cf-game/wiki/gdd)
 
-### 1.3	References
+### 1.3    References
 
 Game engine [Unity3D](https://unity3d.com/unity).
 
 ## 2 System overview
 
-### 2.1	Application domain
+### 2.1    Application domain
 
 Turbo Nurse is a standalone education game made for Need 4 Speed project at JAMK, Jyväskylä's university of applied sciences.   
 
@@ -51,7 +49,7 @@ The source code is found on this GitHub page.
 Media files can be found here.
 Media files should be placed into assets folder. As in /assets/media.
 
-### 2.2	Hardware environment
+### 2.2    Hardware environment
 
 PC:   
 Windows 7/8/10 32&64bit.  
@@ -62,7 +60,7 @@ Keyboard.
 Tablet:   
 Android 4.0 Ice Cream Sandwich or newer.
 
-### 2.3	Software environment
+### 2.3    Software environment
 
 Turbo Nurse is made with a game engine called [Unity3D](https://unity3d.com/).    
 Unity games require:    
@@ -70,7 +68,7 @@ Operating system: Windows 7 SP1+, 8, 10.
 Software: DirectX9 (shader model 2.0).   
 
 
-### 2.4	Preconditions
+### 2.4    Preconditions
 
 The client didn't specify strict conditions, except the fact that game has to educate the player. 
 Unity3D scripting uses C# or UnityScript (modified JavaScript).
@@ -95,20 +93,20 @@ The game uses JSON files to store data. There are two files which are loaded at 
 
 Items.json file includes all the medicine information which is used in the game. The file is located in streaming assets folder in the game folder. The files structure is the following:    
     
-	{
-		"id": 0, 
-		"title": "Ibuprofen",
-		"desc": "Painkiller",
-		"usage": "Fever",
-		"defaultDos": 400,
-		"dosages": {
-			"small": 200,
-			"medium": 400,
-			"high": 800
-		},
+    {
+        "id": 0, 
+        "title": "Ibuprofen",
+        "desc": "Painkiller",
+        "usage": "Fever",
+        "defaultDos": 400,
+        "dosages": {
+            "small": 200,
+            "medium": 400,
+            "high": 800
+        },
         "dosagesPerDay": 0,
-		"canSplit": 1
-	},    
+        "canSplit": 1
+    },    
 
 "ID" is used to identify and fetch the drugs information. 
 "Title" is the drug's effective agent.
@@ -123,12 +121,16 @@ Items.json file includes all the medicine information which is used in the game.
 
 Player.json is a save file for local profiles. At the current version of the game, only one profile will be saved here. This profile includes saved name, head model, high score and gender of the fictional character. This file is located in applications persistent data path, more information [here.](https://docs.unity3d.com/ScriptReference/Application-persistentDataPath.html).
 
-### 3.3	Bug and exception procedures
+### 3.3    Bug and exception procedures
 
 The game engine Unity does all exception handling. If an exception is thrown it will not be shown to the player. The game engine skips the components tasks and moves on. This might cause bugs.
  
 ## 4 Module/class/process descriptions
 
+### 4.1 Overview
+
+Descriptions under this are for script components made for the game. Other components used in game are made with Unity and this document is not going in-depth to make the reader understand Unity.     
+The comments and the code itself document these components better. This document will give only short description what the component is designed to do.
 
 ## 5 Outside components and technical solutions
 
