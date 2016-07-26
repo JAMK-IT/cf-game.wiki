@@ -140,12 +140,11 @@ Game progression with unlockable rooms.
 
 ## 7 Follow-up development
 
-* More minigames:    
-** casting
-** CPR 
-** liquid medicine administration.    
-* Networking for high scores.    
-* More customization options:     
-** Clothes    
-
+- More minigames
+    - Casting
+    - CPR
+    - Liquid medicine administration
+- Networking for high scores.
+- More customization options:
+    - Clothes
 
