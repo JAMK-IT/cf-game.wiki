@@ -198,7 +198,7 @@ Handles loading and changing the head models.
 
 ### 4.1.17 IiroAnimBehavior + HoitsuAnimation
 
-Handles animations.
+Handles animations like walking, sleeping and sitting.
 
 ## 4.2 NPC components
 
