@@ -96,7 +96,7 @@ The drug information in the game is listed in a JSON file. This JSON file is pla
 			"medium": 400,
 			"high": 800
 		},
-                "dosagesPerDay": 0,
+        "dosagesPerDay": 0,
 		"canSplit": 1
 	},    
 
