@@ -81,9 +81,13 @@ Since Unity's entity system is based on components, the script components do not
 For example, in this project, we created an artificial intelligence for the patients in the game. This AI is not split into more than three components.   
 Components are part of instances of prefabs, game objects which can be placed into the game world. Component scripts take use of game objects "tags" or names to find each other to communicate.    
 
-#### 3.2.2 Drug database
+### 3.2 Database architecture
 
-The drug information in the game is listed in a JSON file. This JSON file is placed in StreamingAssets folder inside the game folder and is called Items.json. The file's structure is following:    
+The game uses JSON files to store data. There are two files which are loaded at the launch of the game. Player.json and Items.json.
+
+#### 3.2.1 Drug database
+
+Items.json file includes all the medicine information which is used in the game. The file is located in streaming assets folder in the game folder. The files structure is the following:    
     
 	{
 		"id": 0, 
@@ -109,26 +113,13 @@ The drug information in the game is listed in a JSON file. This JSON file is pla
 "DosagesPerDay" is an indication if there is a default for how many times in a day this medicine should be administrated. If this is 0, the game will randomize the number from one to four.
 "CanSplit" indicates if the drug is splittable.
 
-The drug database is hosted on a VPS provided by Digital Ocean
-and uses MySQL. It contains medicine data that is queried from 
-the application and used to populate the game with real world
-data.
+#### 3.2.2 Save file
 
-The Drug database is shared by other teams working on the same
-project.
+Player.json is a save file for local profiles. At the current version of the game, only one profile will be saved here. This profile includes saved name, head model, high score and gender of the fictional character. This file is located in applications persistent data path, more information [here.](https://docs.unity3d.com/ScriptReference/Application-persistentDataPath.html).
 
-[[https://raw.githubusercontent.com/Replica94/SysProjE/master/resources/druq.png|alt=DB diagram]]
-
-The drug database data was imported from Fimea.
-See [Fimea's page](http://www.fimea.fi/laakehaut_ja_luettelot/perusrekisteri)
-for more detailed information about the database and its fields.
-
-	
 ### 3.3	Bug and exception procedures
 
-The exception protocols observed within JavaScript code are mostly absent. If modules or classes throw exceptions, no message is displayed to the user. Sometimes only feedback to the user is the apparent inoperability of certain functionalities, UI elements or the whole application. However, if a game object causes errors, the Engine catches them and redirects the message to browsers debugging log.
-
-The backend uses return value validation to control for errors.
+The game engine Unity does all exception handling. If an exception is thrown it will not be shown to the player. The game engine skips the components tasks and moves on. This might cause bugs.
  
 ## 4 Module/class/process descriptions
 
