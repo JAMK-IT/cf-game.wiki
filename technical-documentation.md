@@ -35,6 +35,8 @@ The product name was decided to be Turbo Nurse. This product is designed to work
 
 The game is designed to work on as a standalone game on Windows and android tablets.
 
+More about the game design in game design document [here.](https://github.com/JAMK-IT/cf-game/wiki/gdd)
+
 ### 1.3	References
 
 Game engine [Unity3D](https://unity3d.com/unity).
