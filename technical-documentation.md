@@ -15,7 +15,7 @@
         - 3.2.1 Drug database
         - 3.2.2 Save file
     - 3.3 Bug and exception procedures
-- **4 Module, class and process descriptions**
+- **4 Component descriptions**
 - **5 Outside components and technical solutions**
 - **6 Abandoned solutions**
 - **7 Follow-up development**
