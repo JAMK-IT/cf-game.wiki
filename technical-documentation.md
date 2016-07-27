@@ -28,6 +28,8 @@ This documentation is designed to be public documentation about the project and 
 
 Technical documentation is for those who might want to know something about the process and the product itself. It will also tell everything about the primary technologies used during the Turbo Nurse game production.
 
+This document does not explain Unity3D game engine. It covers only scripting side from Unity components. 
+
 ### 1.2    Product and environment
 The product name was decided to be Turbo Nurse. This product is designed to work as an education game for nursing students and graduates. The product will help these students in their endeavors to learn the basics and the advanced things of healthcare.
 
@@ -53,7 +55,7 @@ Media files should be placed into assets folder. As in /assets/media.
 
 PC:   
 Windows 7/8/10 32&64bit.  
-GPU with OpenGL 3.2 support.   
+GPU with OpenGL 3.2 and/or directx9 support.   
 External mouse or touchpad mouse.   
 Keyboard.   
 
@@ -79,11 +81,11 @@ Unity3D scripting uses C# or UnityScript (modified JavaScript).
 
 The game engine Unity3D has closed source code.
 Games with Unity are built with prefabs and instances of those prefabs. The prefabs are built from components like scripts, meshes, materials. The component scripts use JavaScript or C#. In this project, C# was used.
-Some data like medicine and profile information are loaded from JSON files.   
+Some data like medicine and profile information are loaded from JSON files.    
 Since Unity's entity system is based on components, the script components do not use rich object-orientation. Scripts components in Unity aim to take care of one task. However they can be used on a larger scale, but it is not recommended.
 For example, in this project, an artificial intelligence was created for the patients in the game. This AI is not split into more than three components.    
 
-Components are part of instances of prefabs, game objects which can be placed into the game world. Component scripts take use of game objects "tags" or names to find each other to communicate. However since Unity is a closed source program, the search algorithm for this is unknown.  
+Components are part of instances of prefabs, game objects which can be placed into the game world. Component scripts take use of game objects "tags" or names to find each other to communicate. However, since Unity is a closed source program, the search algorithm for this is unknown.  
 
 ### 3.2 Database architecture
 
@@ -127,26 +129,26 @@ The game engine Unity does all exception handling. If an exception is thrown it 
  
 ## 4 Component descriptions
 
-Descriptions under this are for script components made for the game. Other components used in game are made with Unity and this document is not going in-depth to make the reader understand Unity.     
-The comments and the code itself document these components better. This document will give only short description what the component is designed to do. Some minor components were left out.
+Descriptions under this are for script components made for the game. Other components used in the game are made with Unity and this document is not going in-depth to make the reader understand Unity.        
+The comments and the code itself document these script components better. This document will give only short description what the component is designed to do. 
 
 ## 4.1 General components
 
 ### 4.1.1 CameraMovement
 
-Handles all camera related functionality, like switching between different cameras and locking the camera to certain object.
+Handles all camera-related functionality, like switching between different cameras and locking the camera to the certain object.
 
 ### 4.1.2 ClockTime + ChangeSprite
 
-Handles all game time related functionality, like switching time of day and checking that medicine has been administered at correct time.
+Handles all game time-related functionality, like switching time of day and checking that medicine has been administered at the correct time.
 
 ### 4.1.3 CombineMeshes
 
-Combines children's meshes to one mesh for performance boost.
+Combines children's meshes to one mesh for a performance boost.
 
 ### 4.1.4 Computer + ComputerButtons
 
-Handles the ingame computer behavior, like displaying patient database and daily schedule.
+Handles the in-game computer behavior, like displaying patient database and daily schedule.
 
 ### 4.1.5 CustomizeCharacter
 
@@ -162,7 +164,7 @@ Handles the general game flow, like changing day.
 
 ### 4.1.8 Inventory
 
-Handles player's inventory related functionality, like adding and removing items.
+Handles player's inventory-related functionality, like adding and removing items.
 
 ### 4.1.9 ItemData
 
@@ -170,7 +172,7 @@ Contains one single item's data and handles functionality related to clicking th
 
 ### 4.1.10 ItemDatabase
 
-Contains all the items in the game and loads them from external JSON-file. Also contains the Item-class.
+Contains all the items in the game and loads them from external JSON-file. Also, contains the Item-class.
 
 ### 4.1.11 PlayerControl
 
@@ -212,11 +214,11 @@ Handles NPCs booking for objects, such as beds and chairs.
 
 ### 4.2.3 NPC
 
-The NPC-component is huge, and it should've been separated into many smaller components. The component handles the AI of the patient NPCs. It is built with state machine design.
+The NPC-component is huge, and it should've been separated into many smaller components. The component handles the AI of the patient NPCs. It is built with state machine design. Additionally, handles medicine administration and initialization for the patient.
 
 ### 4.2.4 NPCManager
 
-Handles all the patient NPCs and spawning them.
+Handles all the NPCs collective controlling like spawning them.
 
 ### 4.2.5 NurseAI
 
@@ -238,7 +240,7 @@ Handles hand disinfectant related functionality.
 
 ### 4.3.3 MedCabinet + MedCabInventory + MedContainer
 
-Handles loading all medicines from database, creating medicine containers from them and displaying them in the medicine cabinet.
+Handles loading all medicines from the database, creating medicine containers from them and displaying them in the medicine cabinet.
 
 ### 4.3.4 MedCup
 
@@ -306,11 +308,11 @@ Handles general UI related functionality like displaying the game over screen as
 
 ### 4.5.1 Mascot
 
-Handles animating the mascot according to it's state.
+Handles animating the mascot according to its state.
 
 ### 4.5.2 Tutorial
 
-Handles the complete flow of the tutorial, created with state machine.
+Handles the complete flow of the tutorial, created with a state machine.
 
 ## 5 Outside components and technical solutions
 
