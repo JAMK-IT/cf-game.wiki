@@ -16,6 +16,11 @@
         - 3.2.2 Save file
     - 3.3 Bug and exception procedures
 - **4 Component descriptions**
+    - 4.1 General components
+    - 4.2 NPC components
+    - 4.3 Minigame components
+    - 4.4 UI components
+    - 4.5 Tutorial components
 - **5 Outside components and technical solutions**
 - **6 Abandoned solutions**
 - **7 Follow-up development**
