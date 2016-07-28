@@ -53,8 +53,9 @@ Game engine [Unity3D](https://unity3d.com/unity).
 Turbo Nurse is a standalone education game made for Need 4 Speed project at JAMK, Jyväskylä's university of applied sciences.   
 
 The source code is found on this GitHub page.   
-Media files can be found here.
-Media files should be placed into assets folder. As in /assets/media.
+All files can be found [here.](https://www.dropbox.com/s/gxahkzfpqsqh0ay/TurboNurseFinalAll.zip?dl=0)
+The zip files includes media files, built versions for windows 32/64bit and android 4.0+
+Media files should be located at "gamefolder"/Assets/media
 
 ### 2.2    Hardware environment
 
