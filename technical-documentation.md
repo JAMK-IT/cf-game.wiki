@@ -127,7 +127,7 @@ Items.json file includes all the medicine information which is used in the game.
 
 #### 3.2.2 Save file
 
-Player.json is a save file for local profiles. At the current version of the game, only one profile will be saved here. This profile includes saved name, head model, high score and gender of the fictional character. This file is located in applications persistent data path, more information [here.](https://docs.unity3d.com/ScriptReference/Application-persistentDataPath.html).
+Player.json is a save file for local profiles. At the current version of the game, only one profile will be saved here. This profile includes saved name, head model, high score and gender of the fictional character. This file is located in applications persistent data path, more information [here.](https://docs.unity3d.com/ScriptReference/Application-persistentDataPath.html)
 
 ### 3.3    Bug and exception procedures
 
